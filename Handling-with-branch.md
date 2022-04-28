@@ -1,1 +1,1 @@
-* create a branch with the command 'git branch mein-branch'
+* create a branch with the command 'git branch mein-branch' (the user is still working with the old/default branch e.g. master)
