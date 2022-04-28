@@ -1,0 +1,1 @@
+Execute the command 'git branch -d mein-branch' in the git bash
